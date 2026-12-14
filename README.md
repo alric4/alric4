@@ -32,17 +32,13 @@ I'm a 2nd-year Computer Engineering student interested in backend development an
 <img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" />
 </div>
 
+
 ### 🗄️ Database
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=mssql&theme=dark" />
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+</p>
 
-### 🔧 Tools
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" />
-</div>
 
 ---
 
@@ -60,23 +56,25 @@ Library management application developed using C# and SQL Server.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=alric4&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=alric4&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alric4&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=alric4&theme=tokyonight&hide_border=true" />
+<img width="90%" src="https://streak-stats.demolab.com/?user=alric4&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=alric4&theme=tokyo-night&hide_border=true" />
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=alric4&theme=tokyo-night" />
 
 </div>
+
 
 ---
 
