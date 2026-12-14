@@ -1,16 +1,12 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Ali Arslan
+# Hi, I'm Ali Arslan 👋
 
 ### Computer Engineering Student | C# & .NET Developer
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=alric4&label=PROFILE%20VIEWS&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-38BDF8?style=flat" />
-</p>
-
-**Learning, building and improving every day.**
+<img src="https://komarev.com/ghpvc/?username=alric4&label=PROFILE%20VIEWS&color=0e75b6&style=flat" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-38BDF8?style=flat" />
 
 </div>
 
@@ -19,8 +15,6 @@
 ## 👨‍💻 About Me
 
 I'm a 2nd-year Computer Engineering student interested in backend development and database-driven applications.
-
-Currently, I'm focusing on the C# and .NET ecosystem, improving my development skills through hands-on projects.
 
 - 💻 Developing applications with C# and .NET
 - 🗄️ Working with SQL Server and relational databases
@@ -32,45 +26,55 @@ Currently, I'm focusing on the C# and .NET ecosystem, improving my development s
 
 ## 🛠️ Tech Stack
 
-**Languages & Frameworks**
+### 💻 Languages & Frameworks
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" />
-</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" />
+</div>
 
-**Database**
+### 🗄️ Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mssql&theme=dark" />
-</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=mssql&theme=dark" />
+</div>
 
-**Tools & Technologies**
+### 🔧 Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" />
-</p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" />
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📊 [GelirGiderTakip](https://github.com/alric4/GelirGiderTakip)
+### 📊 GelirGiderTakip
+C# and SQL Server based console application for tracking income and expenses.
 
-A console-based income and expense tracking application developed using C# and SQL Server.
+[View Repository](https://github.com/alric4/GelirGiderTakip)
 
-### 📚 [KutuphaneYonetimSistemi](https://github.com/alric4/KutuphaneYonetimSistemiDb)
+### 📚 KutuphaneYonetimSistemi
+Library management application developed using C# and SQL Server.
 
-A library management system built with C# and SQL Server, focusing on database operations and management.
+[View Repository](https://github.com/alric4/KutuphaneYonetimSistemiDb)
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alric4&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=alric4&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img height="165" src="https://streak-stats.demolab.com/?user=alric4&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alric4&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=alric4&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=alric4&theme=tokyo-night&hide_border=true" />
 
 </div>
 
@@ -81,7 +85,7 @@ A library management system built with C# and SQL Server, focusing on database o
 <div align="center">
 
 <a href="mailto:alirsln93@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
