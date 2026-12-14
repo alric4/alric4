@@ -71,7 +71,9 @@ Library management application developed using C# and SQL Server.
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=alric4&theme=tokyo-night" />
+
+<img width="90%" src="https://gitshine.com/graph?username=alric4&theme=tokyo-night" />
+
 
 </div>
 
