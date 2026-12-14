@@ -73,7 +73,9 @@ Library management application developed using C# and SQL Server.
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com/?user=alric4&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://gitshine.com/graph?username=alric4&theme=tokyo-night" />
+
 
 <br/><br/>
 
