@@ -74,7 +74,13 @@ Library management application developed using C# and SQL Server.
 <br/><br/>
 
 
-<img width="90%" src="https://gitshine.com/graph?username=alric4&theme=tokyo-night" />
+
+<div align="center">
+
+<img width="100%" src="https://gitshine.com/graph?username=alric4&theme=tokyo-night&days=90&height=300&area=true" />
+
+</div>
+
 
 
 <br/><br/>
