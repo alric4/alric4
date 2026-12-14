@@ -1,107 +1,90 @@
-
-<div align="center">
-
-# Hi, I'm Ali Arslan 👋
-
-### Computer Engineering Student | C# & .NET Developer
-
-<img src="https://komarev.com/ghpvc/?username=alric4&label=PROFILE%20VIEWS&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-38BDF8?style=flat" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a 2nd-year Computer Engineering student interested in backend development and database-driven applications.
-
-- 💻 Developing applications with C# and .NET
-- 🗄️ Working with SQL Server and relational databases
-- ⚙️ Learning ADO.NET and Entity Framework Core
-- 🌱 Exploring backend development and software architecture
-- 🎯 Goal: Building scalable and reliable backend systems
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages & Frameworks
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" />
-</div>
-
-
-### 🗄️ Database
-
-<p>
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
-</p>
-
-
-### 🔧 Tools
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" />
-</div>
-
----
-
-## 🚀 Featured Projects
-
-### 📊 GelirGiderTakip
-C# and SQL Server based console application for tracking income and expenses.
-
-[View Repository](https://github.com/alric4/GelirGiderTakip)
-
-### 📚 KutuphaneYonetimSistemi
-Library management application developed using C# and SQL Server.
-
-[View Repository](https://github.com/alric4/KutuphaneYonetimSistemiDb)
-
----
-
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=alric4&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alric4&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
+\<img width="100%" alt="Kırmızı gözler animasyonu" src="[https://github.com/user-attachments/assets/9cabd2a3-b5e7-46fe-ad43-0b85679fd0d5](https://github.com/user-attachments/assets/9cabd2a3-b5e7-46fe-ad43-0b85679fd0d5)" />
 
 
 
-<div align="center">
+\</div>
 
-<img width="100%" src="https://gitshine.com/graph?username=alric4&theme=tokyo-night&days=90&height=300&area=true" />
+\<img src="[https://komarev.com/ghpvc/?username=alric4&label=PROFILE%20VIEWS&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=alric4\&label=PROFILE%20VIEWS\&color=0e75b6\&style=flat)" />
 
-</div>
-
-
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=alric4&theme=tokyo-night" />
-
-</div>
+\<img src="[https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-38BDF8?style=flat](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-38BDF8?style=flat)" />
 
 
----
 
-## 📫 Contact
+\`\`\`yaml
 
-<div align="center">
+isim:   Ali
 
-<a href="mailto:alirsln93@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+rol:    Bilgisayar Mühendisliği Öğrencisi (2. sınıf)
 
-<br/><br/>
+odak:   C# / .NET, veritabanı uygulamaları
 
-**Learning by building. Growing through experience.**
+şu_an:  ADO.NET ve Entity Framework Core ile projeler geliştiriyorum
 
-</div>
+\`\`\`
+
+
+
+- 🎓 Bilgisayar Mühendisliği 2. sınıf öğrencisiyim
+- 💻 C# ile konsol uygulamaları ve veritabanı projeleri yapıyorum
+- 🗄️ SQL Server üzerinde ADO.NET ve EF Core (Code First) çalışıyorum
+- 🌱 Öğrendiklerimi küçük projelerle pekiştiriyorum
+- 📫 Bana ulaşmak için aşağıdaki kanalı kullanabilirsin
+
+
+
+\<div align="center">
+
+
+
+\<a href="mailto:alirsln93@gmail.com">\<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
+
+
+
+\### Diller & Framework'ler
+
+\<img src="[https://skillicons.dev/icons?i=cs,dotnet&theme=dark](https://skillicons.dev/icons?i=cs,dotnet\&theme=dark)" />
+
+
+
+\### Veritabanı & Araçlar
+
+\<img src="[https://skillicons.dev/icons?i=mssql,git,github,vscode,visualstudio&theme=dark](https://skillicons.dev/icons?i=mssql,git,github,vscode,visualstudio\&theme=dark)" />
+
+
+
+\</div>
+
+
+
+\### 📂 Projelerim
+
+
+
+\## Projeler
+
+
+
+- [GelirGiderTakip]\([https://github.com/alric4/GelirGiderTakip](https://github.com/alric4/GelirGiderTakip)): C# ve SQL Server ile gelir-gider takip konsol uygulaması.
+- [KutuphaneYonetimSistemi]\([https://github.com/alric4/KutuphaneYonetimSistemiDb](https://github.com/alric4/KutuphaneYonetimSistemiDb)): C# ve SQL Server ile kütüphane yönetim sistemi (geliştiriliyor).
+
+
+
+
+
+
+
+\<br>
+
+
+
+\<div align="center">
+
+&#x20; \<img height="165" src="[https://streak-stats.demolab.com/?user=alric4&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=alric4\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+
+
+
+
+düzenlememe yardımcı ol [https://github.com/alric4](https://github.com/alric4)
