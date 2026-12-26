@@ -1,95 +1,104 @@
-
 <div align="center">
 
-# Hi, I'm Ali Arslan 👋
+# Ali Arslan
 
-### Computer Engineering Student | C# & .NET Developer
+### Computer Engineering Student · Backend Developer
 
-<img src="https://komarev.com/ghpvc/?username=alric4&label=PROFILE%20VIEWS&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-38BDF8?style=flat" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a 2nd-year Computer Engineering student interested in backend development and database-driven applications.
-
-- 💻 Developing applications with C# and .NET
-- 🗄️ Working with SQL Server and relational databases
-- ⚙️ Learning ADO.NET and Entity Framework Core
-- 🌱 Exploring backend development and software architecture
-- 🎯 Goal: Building scalable and reliable backend systems
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages & Frameworks
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" />
-</div>
-
-
-### 🗄️ Database
+Building practical software with **C#**, **.NET** and **SQL Server**.
 
 <p>
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+  <a href="https://github.com/alric4">
+    <img src="https://komarev.com/ghpvc/?username=alric4&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
+  <img src="https://img.shields.io/badge/FOCUS-Backend%20Development-0f172a?style=for-the-badge" alt="Backend development" />
 </p>
-
-
----
-
-## 🚀 Featured Projects
-
-### 📊 GelirGiderTakip
-C# and SQL Server based console application for tracking income and expenses.
-
-[View Repository](https://github.com/alric4/GelirGiderTakip)
-
-### 📚 KutuphaneYonetimSistemi
-Library management application developed using C# and SQL Server.
-
-[View Repository](https://github.com/alric4/KutuphaneYonetimSistemiDb)
-
----
-
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=alric4&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alric4&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com/?user=alric4&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-
-<img width="90%" src="https://gitshine.com/graph?username=alric4&theme=tokyo-night" />
-
 
 </div>
 
+---
+
+## About
+
+I'm a Computer Engineering student focused on backend development and database-driven applications. I enjoy turning ideas into working software, understanding how systems operate behind the scenes, and improving through hands-on projects.
+
+- Developing with **C#**, **.NET** and **ASP.NET Core**
+- Working with **SQL Server**, **ADO.NET** and **Entity Framework Core**
+- Learning about API design, clean code and software architecture
+- Building projects to strengthen my problem-solving and engineering skills
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git,github&theme=dark" alt="C sharp, .NET, Visual Studio, Git and GitHub" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/Entity%20Framework%20Core-6C3FC5?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
+<img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+
+</div>
+
+## Featured Projects
+
+### [Shortly](https://github.com/alric4/Shortly)
+A URL shortener built with ASP.NET Core Web API and .NET 10.
+
+- Generates unique short codes and redirects visitors to original URLs
+- Tracks clicks and supports link listing, details and deactivation
+- Uses Entity Framework Core, SQL Server and Swagger
+
+**Stack:** C# · .NET 10 · ASP.NET Core Web API · EF Core · SQL Server
+
+### [GelirGiderTakip](https://github.com/alric4/GelirGiderTakip)
+A console-based income and expense tracking application.
+
+- Add, list, update and delete financial records
+- Calculate income, expenses and balance
+- Filter records by type and category
+
+**Stack:** C# · SQL Server · ADO.NET
+
+### [KutuphaneYonetimSistemiDb](https://github.com/alric4/KutuphaneYonetimSistemiDb)
+A relational database project for managing books, members and loan records.
+
+- Designed related tables with primary and foreign keys
+- Includes sample data and SQL Server setup scripts
+
+**Stack:** SQL Server · T-SQL · Database Design
 
 ---
 
-## 📫 Contact
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alric4&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alric4&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=alric4&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## Connect
 
 <div align="center">
 
 <a href="mailto:alirsln93@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ali" />
+</a>
+<a href="https://github.com/alric4">
+  <img src="https://img.shields.io/badge/GitHub-alric4-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
 
 <br/><br/>
 
-**Learning by building. Growing through experience.**
+*Learning by building. Improving one project at a time.*
 
 </div>
