@@ -4,12 +4,10 @@
 
 ### Computer Engineering Student · Backend Developer
 
-Building practical software with **C#**, **.NET** and **SQL Server**.
+Building backend applications with **C#**, **.NET** and **SQL Server**.
 
 <p>
-  <a href="https://github.com/alric4">
-    <img src="https://komarev.com/ghpvc/?username=alric4&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=alric4&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
   <img src="https://img.shields.io/badge/FOCUS-Backend%20Development-0f172a?style=for-the-badge" alt="Backend development" />
 </p>
 
@@ -19,12 +17,12 @@ Building practical software with **C#**, **.NET** and **SQL Server**.
 
 ## About
 
-I'm a Computer Engineering student focused on backend development and database-driven applications. I enjoy turning ideas into working software, understanding how systems operate behind the scenes, and improving through hands-on projects.
+I'm a Computer Engineering student focused on backend development and database-driven applications. I enjoy designing APIs, working with relational data and turning ideas into practical software.
 
-- Developing with **C#**, **.NET** and **ASP.NET Core**
+- Building applications with **C#**, **.NET** and **ASP.NET Core**
 - Working with **SQL Server**, **ADO.NET** and **Entity Framework Core**
-- Learning about API design, clean code and software architecture
-- Building projects to strengthen my problem-solving and engineering skills
+- Practicing REST API design, data modeling and software architecture
+- Learning through hands-on projects and continuous improvement
 
 ## Tech Stack
 
@@ -41,31 +39,25 @@ I'm a Computer Engineering student focused on backend development and database-d
 
 </div>
 
-## Featured Projects
+## Selected Projects
+
+### [Barberly](https://github.com/alric4/Barberly)
+Appointment booking backend for barber and hair salon businesses, with staff/service management and overlapping appointment prevention.
+
+**Stack:** C# · .NET 10 · ASP.NET Core Web API · EF Core · SQL Server
 
 ### [Shortly](https://github.com/alric4/Shortly)
-A URL shortener built with ASP.NET Core Web API and .NET 10.
-
-- Generates unique short codes and redirects visitors to original URLs
-- Tracks clicks and supports link listing, details and deactivation
-- Uses Entity Framework Core, SQL Server and Swagger
+A URL shortener API that creates unique short links, redirects visitors and tracks clicks.
 
 **Stack:** C# · .NET 10 · ASP.NET Core Web API · EF Core · SQL Server
 
 ### [GelirGiderTakip](https://github.com/alric4/GelirGiderTakip)
-A console-based income and expense tracking application.
-
-- Add, list, update and delete financial records
-- Calculate income, expenses and balance
-- Filter records by type and category
+A console-based application for managing income and expense records with database-backed CRUD operations.
 
 **Stack:** C# · SQL Server · ADO.NET
 
-### [KutuphaneYonetimSistemiDb](https://github.com/alric4/KutuphaneYonetimSistemiDb)
-A relational database project for managing books, members and loan records.
-
-- Designed related tables with primary and foreign keys
-- Includes sample data and SQL Server setup scripts
+### [Library Management Database](https://github.com/alric4/KutuphaneYonetimSistemiDb)
+A relational database design for books, members and loan records, using primary and foreign key relationships.
 
 **Stack:** SQL Server · T-SQL · Database Design
 
