@@ -57,6 +57,9 @@ I'm a Computer Engineering student focused on **backend development**. I enjoy b
 
 <div align="center">
 
+<a href="https://github.com/alric4/Barberly">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=alric4&repo=Barberly&theme=tokyonight&hide_border=true" alt="Barberly repository card" />
+</a>
 <a href="https://github.com/alric4/Shortly">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=alric4&repo=Shortly&theme=tokyonight&hide_border=true" alt="Shortly repository card" />
 </a>
@@ -69,11 +72,13 @@ I'm a Computer Engineering student focused on **backend development**. I enjoy b
 
 </div>
 
-| Project | What it does | Stack |
+| Project | What it does | Stack / Access |
 |:--|:--|:--|
+| [Barberly](https://github.com/alric4/Barberly) | Appointment booking backend for barber and hair salon businesses, including staff and service management. | C# · .NET 10 · ASP.NET Core Web API · EF Core · SQL Server |
 | [Shortly](https://github.com/alric4/Shortly) | URL shortener API with unique links, redirects and click tracking. | C# · .NET 10 · EF Core · SQL Server |
 | [GelirGiderTakip](https://github.com/alric4/GelirGiderTakip) | Console app for tracking income, expenses and balances. | C# · ADO.NET · SQL Server |
 | [Library Management DB](https://github.com/alric4/KutuphaneYonetimSistemiDb) | Relational database for books, members and loan records. | SQL Server · T-SQL |
+| **YKS Takip Platformu** · [Private repository](https://github.com/alric4/YksTakipPlatformu) | Exam-preparation tracking platform. Included as a private project; source and implementation details are not publicly accessible. | Private · Details not published |
 
 ---
 
